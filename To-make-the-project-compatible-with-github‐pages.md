@@ -29,3 +29,9 @@ BUNDLED WITH
 git add Gemfile.lock
 git commit -m "Fix Gemfile.lock for GitHub Pages Ruby 3.1"
 git push
+
+
+Error: 2
+Your bundle only supports platforms ["x64-mingw-ucrt"] but your local platform
+is x86_64-linux. Add the current platform to the lockfile with
+`bundle lock --add-platform x86_64-linux` and try again.
